@@ -1,0 +1,9 @@
+deepagents
+tavily-python
+streamlit
+langchain-openai
+langchain-core
+pypdf
+python-docx
+pandas
+python-dotenv
